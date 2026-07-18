@@ -35,6 +35,7 @@ function clearDisplay(){
      historyscr.textContent="";
 }
 
+
 function deleteLast(){
      mainscr.textContent  =  mainscr.textContent.slice(0,-1);
 }

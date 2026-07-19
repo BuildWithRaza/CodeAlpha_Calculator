@@ -19,10 +19,12 @@ function calculate() {
             historyscr.textContent = mainscr.textContent + `= ${result}`;
             mainscr.textContent = result;
         }
+        console.log(result);
+        
 
     }
     catch (err) {
-        
+
         historyscr.textContent = mainscr.textContent + `= ${err.name}`;
         mainscr.textContent = "";
         console.log(err.name);

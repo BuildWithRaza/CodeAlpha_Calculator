@@ -22,6 +22,9 @@ function calculate() {
 
     }
     catch (err) {
+        
+        historyscr.textContent = mainscr.textContent + `= ${err.name}`;
+        mainscr.textContent = "";
         console.log(err.name);
         console.log(err.message);
 
